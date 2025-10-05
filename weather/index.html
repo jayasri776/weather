@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Wizard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>WEATHER APP</h1>
+    <div class="weather-app">
+      <div class="weather-card">
+        <div class="search-bar">
+          <input type="text" id="cityInput" placeholder="City Name" />
+          <button onclick="fetchWeather()">🔍</button>
+        </div>
+        <div class="weather-info">
+          <h1 id="temperature">--°C</h1>
+          <p id="feelsLike">Feels like --°C</p>
+          <p id="condition">--</p>
+        </div>
+        <button id="readMore">Read More</button>
+        <div class="forecast">
+          <h3>Next 3 Days</h3>
+          <ul id="forecastList">
+            <li>Tue: --°C</li>
+            <li>Wed: --°C</li>
+            <li>Thu: --°C</li>
+          </ul>
+        </div>
+        <div class="nav-buttons">
+          <button onclick="changeDay(-1)">Previous Day</button>
+          <button onclick="changeDay(1)">Next Day</button>
+        </div>
+        <div class="utility-buttons">
+          <button onclick="changeCity()">Change City</button>
+          <button onclick="refreshWeather()">Refresh</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
